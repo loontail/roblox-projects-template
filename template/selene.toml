@@ -1,0 +1,3 @@
+# Selene auto-downloads the Roblox standard library on first run
+# (refreshed every 6 hours; force a refresh with `selene update-roblox-std`).
+std = "roblox"

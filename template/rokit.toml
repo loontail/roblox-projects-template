@@ -1,0 +1,8 @@
+# Toolchain manifest for Rokit (https://github.com/rojo-rbx/rokit).
+# Run `rokit install` in this folder to install the pinned tools.
+# Pins reflect latest stable as of 2026-06; review periodically.
+
+[tools]
+rojo = "rojo-rbx/rojo@7.6.1"
+stylua = "JohnnyMorganz/stylua@2.5.2"
+selene = "Kampfkarren/selene@0.31.0"
